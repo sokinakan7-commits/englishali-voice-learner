@@ -5,7 +5,7 @@ package.domain = org.example
 source.dir = .
 source.include_exts = py,ttf,json
 version = 1.0
-requirements = python3,kivy==2.3.0,requests,certifi,urllib3,idna,charset-normalizer,arabic-reshaper,python-bidi,ffpyplayer
+requirements = https://github.com/sokinakan7-commits/englishali-voice-learner/blame/8a078758f478c4cfba707c1f41a79dc76ad4498b/file.ini%20(1).txt#L2python3,kivy==2.3.0,requests,certifi,urllib3,idna,charset-normalizer,arabic-reshaper,python-bidi,ffpyplayer
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET
